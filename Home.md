@@ -1,4 +1,3 @@
 Welcome to the ggseg wiki!
 
-This wiki is very much in development. 
-Look at the side-bar to the right for an overview of the wiki pages.
+There is currently no content here, but if you wish to contribute, or see how you can contribute, a new atlas, please see the [ggsegExtra wiki](https://github.com/LCBC-UiO/ggsegExtra/wiki/Contributing%3A-polygon-atlases-new)
